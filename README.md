@@ -11,7 +11,8 @@ Don't use "brew install poetry" on Mac because of later issues with installing p
 
 2) Use Broad dependencies in `pyproject.toml` only pinned to Major versions using `^`. Human editable, but easiest with `poetry add`  
 `poetry add numpy`  
->  requires = ["poetry-core>=2.0.0,<3.0.0"]
+>  dependencies = [  
+>    "numpy (>=2.3.5,<3.0.0)">
 
 3) Run `poetry update` to pull in updated versions
 
